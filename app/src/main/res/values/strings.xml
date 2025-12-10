@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">MedTag</string>
+    <string name="pharmacist_mode_on">PHARMACIST MODE ON\nTouch another phone to sell.</string>
+    <string name="scanning">SCANNING...\nTouch Pharmacist Phone now.</string>
+    <string name="success_data">SUCCESS!\nData: %1$s</string>
+    <string name="error_hold_phones_closer">Error: Hold phones closer!</string>
+</resources>

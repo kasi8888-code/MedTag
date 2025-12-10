@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:gravity="center_horizontal"
+    android:background="#FFFFFF">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="MedTag"
+        android:textSize="32sp"
+        android:textStyle="bold"
+        android:textColor="#0D47A1"
+        android:layout_marginBottom="40dp"/>
+
+    <Button
+        android:id="@+id/btn_pharmacist"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:text="I am a Pharmacist (Send Signal)"
+        android:backgroundTint="#2196F3"
+        android:layout_marginBottom="20dp"/>
+
+    <Button
+        android:id="@+id/btn_consumer"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:text="I am a Consumer (Scan)"
+        android:backgroundTint="#4CAF50"
+        android:layout_marginBottom="30dp"/>
+
+    <Button
+        android:id="@+id/btn_reset"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Reset"
+        android:layout_marginBottom="16dp"/>
+
+    <TextView
+        android:id="@+id/debug_console"
+        android:layout_width="match_parent"
+        android:layout_height="100dp"
+        android:text="Debug Console:
+"
+        android:background="#F0F0F0"
+        android:textColor="#000000"
+        android:padding="8dp"
+        android:textSize="12sp"
+        android:gravity="top"
+        android:scrollbars="vertical"
+        android:layout_marginBottom="16dp"/>
+
+    <TextView
+        android:id="@+id/txt_status"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Ready..."
+        android:gravity="center"
+        android:padding="20dp"
+        android:textSize="18sp"
+        android:background="#EEEEEE"/>
+
+</LinearLayout>
